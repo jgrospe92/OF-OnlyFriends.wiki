@@ -9,3 +9,6 @@
 
 ## Current Version
 - OF-v1.0.0
+
+## User Guide 
+[Guide](https://github.com/jgrospe92/OF-OnlyFriends/blob/main/User-Guide/guide.md)
